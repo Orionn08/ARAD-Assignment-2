@@ -1,0 +1,45 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void __UnityModuleInitialization_Initialize_m9B3F353C9585F4171F6EFB2B0E8C41D63FCA1AA2 (void);
+extern void Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_FC3hX_m0C00C966E575A609E2DDA52DC76BE6D0924DDB73 (void);
+extern void Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_FBgxk_mC64CFBFE509CD4C87C29406C2AA23D8DC5D160CC (void);
+extern void Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_FLULT_m1FC68B5420AB998939E6EF0B4681CE3563566F34 (void);
+extern void Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_Register_m762FE37A8C8267A6B58ADB308253914809BA23D2 (void);
+extern void Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_RegisterLifecycleMethod_m296E751C0EF70C6FCE585C4C4717E57944F1D54F (void);
+extern void MetaQuestFeature_OnBeforeSerialize_mBDBD9B1831B675B51E313203F4085B9E323F986D (void);
+extern void MetaQuestFeature_OnAfterDeserialize_m6CEC9A834FF816944D60749296CF1E826441718E (void);
+extern void MetaQuestFeature__ctor_m5252F2B3583ED0398B5E04ECE2892C240D4F4E63 (void);
+static Il2CppMethodPointer s_methodPointers[9] = 
+{
+	__UnityModuleInitialization_Initialize_m9B3F353C9585F4171F6EFB2B0E8C41D63FCA1AA2,
+	Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_FC3hX_m0C00C966E575A609E2DDA52DC76BE6D0924DDB73,
+	Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_FBgxk_mC64CFBFE509CD4C87C29406C2AA23D8DC5D160CC,
+	Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_FLULT_m1FC68B5420AB998939E6EF0B4681CE3563566F34,
+	Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_Register_m762FE37A8C8267A6B58ADB308253914809BA23D2,
+	Unity__XR__OpenXR__Features__MetaQuestSupport__SFR_RegisterLifecycleMethod_m296E751C0EF70C6FCE585C4C4717E57944F1D54F,
+	MetaQuestFeature_OnBeforeSerialize_mBDBD9B1831B675B51E313203F4085B9E323F986D,
+	MetaQuestFeature_OnAfterDeserialize_m6CEC9A834FF816944D60749296CF1E826441718E,
+	MetaQuestFeature__ctor_m5252F2B3583ED0398B5E04ECE2892C240D4F4E63,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_XR_OpenXR_Features_MetaQuestSupport_CodeGenModule;
+const Il2CppCodeGenModule g_Unity_XR_OpenXR_Features_MetaQuestSupport_CodeGenModule = 
+{
+	"Unity.XR.OpenXR.Features.MetaQuestSupport.dll",
+	9,
+	s_methodPointers,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
