@@ -69,7 +69,6 @@ public class PlayerControl : MonoBehaviour
         //ensures that movement, especially diagonal, can only be a max of 1
         controller.Move(movement * movementSpeed * Time.deltaTime);
         //gets the player's character controller component to move in the inputted direction based on the movement speed
-
     }
 
     public void Jump()

@@ -56,7 +56,6 @@ public class ARPlacementManager : MonoBehaviour
         {
             placementIndicator.SetActive(true);
             //activates the placement indicator
-
             placementIndicator.transform.SetPositionAndRotation(previewPose.position, previewPose.rotation);
             //moves and rotates the placement indicator to match the detected plane's position and rotation
         }
